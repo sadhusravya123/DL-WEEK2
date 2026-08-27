@@ -1,33 +1,36 @@
-Implementation of Multilayer Perceptron (MLP)
+# Multilayer Perceptron (MLP) – Classification & Regression
 
-Aim
+## Aim
 
-To implement a Multilayer Perceptron (MLP) for classification and regression tasks using Python and TensorFlow/Keras.
+To implement a Multilayer Perceptron (MLP) for solving classification and regression problems using neural networks.
 
-Description
+## Description
 
-An MLP is a feed-forward neural network consisting of input, hidden, and output layers. It learns complex relationships between input features and target valu
+An MLP is a feed-forward neural network consisting of an input layer, hidden layers, and an output layer. It learns patterns from data using backpropagation and optimization.
 
-Tasks
-- **Classification:** Predicts discrete class labels.
-- **Regression:** Predicts continuous numerical values.
+### Tasks
 
-Technologies
-- Python
-- NumPy
-- Pandas
-- TensorFlow/Keras
-- Scikit-learn
-- Matplotlib
+* **Classification:** Predict categorical class labels.
+* **Regression:** Predict continuous numerical values.
 
- Workflow
-1. Load and preprocess the dataset.
-2. Split data into training and testing sets.
+## Workflow
+
+1. Load the dataset.
+2. Preprocess and split the data.
 3. Build the MLP model.
 4. Train the model.
-5. Evaluate performance.
-6. Display prediction results and metrics.
+5. Evaluate the model.
+6. Analyze the prediction results.
 
-Evaluation Metrics
-- Classification: Accuracy, Precision, Recall, F1-Score
-- Regression: MAE, MSE, RMSE, R² Score
+## Evaluation Metrics
+
+* Classification: Accuracy, Precision, Recall, F1-Score
+* Regression: MAE, MSE, RMSE, R² Score
+
+## Technologies
+
+Python, TensorFlow/Keras, NumPy, Pandas, Scikit-learn, and Matplotlib.
+
+## Result
+
+The MLP model is implemented successfully for both classification and regression tasks and its performance is evaluated using appropriate metrics.
