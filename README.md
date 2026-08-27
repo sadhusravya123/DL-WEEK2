@@ -1,9 +1,11 @@
 Implementation of Multilayer Perceptron (MLP)
 
 Aim
+
 To implement a Multilayer Perceptron (MLP) for classification and regression tasks using Python and TensorFlow/Keras.
 
 Description
+
 An MLP is a feed-forward neural network consisting of input, hidden, and output layers. It learns complex relationships between input features and target valu
 
 Tasks
